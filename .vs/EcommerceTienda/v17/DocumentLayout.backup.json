@@ -1,0 +1,450 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\EcommerceTienda\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C097FBA-07B8-442B-ABD7-7465570E62C2}|..\\DataService\\DataService.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\dataservice\\services\\interfaces\\icustomerorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C097FBA-07B8-442B-ABD7-7465570E62C2}|..\\DataService\\DataService.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\dataservice\\services\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C097FBA-07B8-442B-ABD7-7465570E62C2}|..\\DataService\\DataService.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\dataservice\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C097FBA-07B8-442B-ABD7-7465570E62C2}|..\\DataService\\DataService.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\dataservice\\services\\customerorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C097FBA-07B8-442B-ABD7-7465570E62C2}|..\\DataService\\DataService.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\dataservice\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C097FBA-07B8-442B-ABD7-7465570E62C2}|..\\DataService\\DataService.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\dataservice\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C097FBA-07B8-442B-ABD7-7465570E62C2}|..\\DataService\\DataService.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\dataservice\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C097FBA-07B8-442B-ABD7-7465570E62C2}|..\\DataService\\DataService.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\dataservice\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C097FBA-07B8-442B-ABD7-7465570E62C2}|..\\DataService\\DataService.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\dataservice\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C097FBA-07B8-442B-ABD7-7465570E62C2}|..\\DataService\\DataService.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\dataservice\\repositories\\customerorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C097FBA-07B8-442B-ABD7-7465570E62C2}|..\\DataService\\DataService.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\dataservice\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C097FBA-07B8-442B-ABD7-7465570E62C2}|..\\DataService\\DataService.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\dataservice\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C097FBA-07B8-442B-ABD7-7465570E62C2}|..\\DataService\\DataService.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\dataservice\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C097FBA-07B8-442B-ABD7-7465570E62C2}|..\\DataService\\DataService.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\dataservice\\interfaces\\icustomerorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A0D6F-5B67-44C6-B94F-CE9851B9D663}|..\\DataContext\\DataContext.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\datacontext\\ecommercedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23ACAA70-AB35-4AF8-821F-F6480B1D980D}|..\\DataModel\\DataModel.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\datamodel\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23ACAA70-AB35-4AF8-821F-F6480B1D980D}|..\\DataModel\\DataModel.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\datamodel\\dtos\\orderdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23ACAA70-AB35-4AF8-821F-F6480B1D980D}|..\\DataModel\\DataModel.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\datamodel\\dtos\\customerorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23ACAA70-AB35-4AF8-821F-F6480B1D980D}|..\\DataModel\\DataModel.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\datamodel\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23ACAA70-AB35-4AF8-821F-F6480B1D980D}|..\\DataModel\\DataModel.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\datamodel\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23ACAA70-AB35-4AF8-821F-F6480B1D980D}|..\\DataModel\\DataModel.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\datamodel\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23ACAA70-AB35-4AF8-821F-F6480B1D980D}|..\\DataModel\\DataModel.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\datamodel\\models\\customerorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23ACAA70-AB35-4AF8-821F-F6480B1D980D}|..\\DataModel\\DataModel.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\datamodel\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A0D6F-5B67-44C6-B94F-CE9851B9D663}|..\\DataContext\\DataContext.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\datacontext\\deltas\\delta.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23ACAA70-AB35-4AF8-821F-F6480B1D980D}|..\\DataModel\\DataModel.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\datamodel\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23ACAA70-AB35-4AF8-821F-F6480B1D980D}|..\\DataModel\\DataModel.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\datamodel\\datamodel.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A0D6F-5B67-44C6-B94F-CE9851B9D663}|..\\DataContext\\DataContext.csproj|c:\\users\\felipe\\source\\repos\\ecommerce\\datacontext\\deltas\\delta.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "..\\DataService\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Services\\ProductService.cs",
+              "RelativeToolTip": "..\\DataService\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:24:13.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "..\\DataService\\Services\\CustomerService.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Services\\CustomerService.cs",
+              "RelativeToolTip": "..\\DataService\\Services\\CustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:24:09.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Services\\CustomerOrderService.cs",
+              "RelativeDocumentMoniker": "..\\DataService\\Services\\CustomerOrderService.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Services\\CustomerOrderService.cs",
+              "RelativeToolTip": "..\\DataService\\Services\\CustomerOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:24:05.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "..\\DataService\\Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "..\\DataService\\Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:24:01.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Services\\Interfaces\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "..\\DataService\\Services\\Interfaces\\ICustomerService.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Services\\Interfaces\\ICustomerService.cs",
+              "RelativeToolTip": "..\\DataService\\Services\\Interfaces\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:24:00.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ICustomerOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Services\\Interfaces\\ICustomerOrderService.cs",
+              "RelativeDocumentMoniker": "..\\DataService\\Services\\Interfaces\\ICustomerOrderService.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Services\\Interfaces\\ICustomerOrderService.cs",
+              "RelativeToolTip": "..\\DataService\\Services\\Interfaces\\ICustomerOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:23:58.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "..\\DataService\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Repositories\\Repository.cs",
+              "RelativeToolTip": "..\\DataService\\Repositories\\Repository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:22:08.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "..\\DataService\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "..\\DataService\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAA2wDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:21:48.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "..\\DataService\\Repositories\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "..\\DataService\\Repositories\\CustomerRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:21:25.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomerOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Repositories\\CustomerOrderRepository.cs",
+              "RelativeDocumentMoniker": "..\\DataService\\Repositories\\CustomerOrderRepository.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Repositories\\CustomerOrderRepository.cs",
+              "RelativeToolTip": "..\\DataService\\Repositories\\CustomerOrderRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:21:05.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "..\\DataService\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "..\\DataService\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:20:40.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "..\\DataService\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "..\\DataService\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:20:13.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Interfaces\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "..\\DataService\\Interfaces\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Interfaces\\ICustomerRepository.cs",
+              "RelativeToolTip": "..\\DataService\\Interfaces\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:19:48.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICustomerOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Interfaces\\ICustomerOrderRepository.cs",
+              "RelativeDocumentMoniker": "..\\DataService\\Interfaces\\ICustomerOrderRepository.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataService\\Interfaces\\ICustomerOrderRepository.cs",
+              "RelativeToolTip": "..\\DataService\\Interfaces\\ICustomerOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:19:22.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderDetailDto.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Dtos\\OrderDetailDto.cs",
+              "RelativeDocumentMoniker": "..\\DataModel\\Dtos\\OrderDetailDto.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Dtos\\OrderDetailDto.cs",
+              "RelativeToolTip": "..\\DataModel\\Dtos\\OrderDetailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:13:20.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CustomerOrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Dtos\\CustomerOrderDto.cs",
+              "RelativeDocumentMoniker": "..\\DataModel\\Dtos\\CustomerOrderDto.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Dtos\\CustomerOrderDto.cs",
+              "RelativeToolTip": "..\\DataModel\\Dtos\\CustomerOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:13:13.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Dtos\\ProductDto.cs",
+              "RelativeDocumentMoniker": "..\\DataModel\\Dtos\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Dtos\\ProductDto.cs",
+              "RelativeToolTip": "..\\DataModel\\Dtos\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:12:12.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Dtos\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "..\\DataModel\\Dtos\\CustomerDto.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Dtos\\CustomerDto.cs",
+              "RelativeToolTip": "..\\DataModel\\Dtos\\CustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:11:41.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Models\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "..\\DataModel\\Models\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Models\\ApiResponse.cs",
+              "RelativeToolTip": "..\\DataModel\\Models\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:10:32.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "..\\DataModel\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Models\\Product.cs",
+              "RelativeToolTip": "..\\DataModel\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:10:11.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "..\\DataModel\\Models\\OrderDetail.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "..\\DataModel\\Models\\OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:09:53.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CustomerOrder.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Models\\CustomerOrder.cs",
+              "RelativeDocumentMoniker": "..\\DataModel\\Models\\CustomerOrder.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Models\\CustomerOrder.cs",
+              "RelativeToolTip": "..\\DataModel\\Models\\CustomerOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:09:42.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "..\\DataModel\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\Models\\Customer.cs",
+              "RelativeToolTip": "..\\DataModel\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:09:18.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EcommerceDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataContext\\EcommerceDbContext.cs",
+              "RelativeDocumentMoniker": "..\\DataContext\\EcommerceDbContext.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataContext\\EcommerceDbContext.cs",
+              "RelativeToolTip": "..\\DataContext\\EcommerceDbContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwAMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:08:44.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DataModel",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\DataModel.csproj",
+              "RelativeDocumentMoniker": "..\\DataModel\\DataModel.csproj",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataModel\\DataModel.csproj",
+              "RelativeToolTip": "..\\DataModel\\DataModel.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-19T18:09:27.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Delta.sql ",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataContext\\Deltas\\Delta.sql",
+              "RelativeDocumentMoniker": "..\\DataContext\\Deltas\\Delta.sql",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\Ecommerce\\DataContext\\Deltas\\Delta.sql",
+              "RelativeToolTip": "..\\DataContext\\Deltas\\Delta.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-19T18:08:39.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
