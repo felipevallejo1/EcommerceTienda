@@ -36,5 +36,11 @@ namespace DataService.Repositories
 
             return orders;
         }
+
+        public override async Task<IEnumerable<CustomerOrder>> GetAllAsync()
+        {
+            return await _context.CustomerOrders.ToListAsync();
+        }
+
     }
 }

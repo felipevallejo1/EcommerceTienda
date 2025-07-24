@@ -18,23 +18,26 @@ public class ProductRepository : Repository<Product>, IProductRepository
         _context = context;
     }
 
-    public async Task AddAsync(Product product)
+    public override async Task<Product> AddAsync(Product product)
     {
         await _context.Products.AddAsync(product);
         await _context.SaveChangesAsync();
+        return product;
     }
 
-    public async Task RemoveAsync(Product product)
+    public override async Task<Product> RemoveAsync(Product product)
     {
         _context.Products.Remove(product);
         await _context.SaveChangesAsync();
+        return product;
 
     }
 
-    public async Task UpdateAsync(Product product)
+    public override async Task<Product> UpdateAsync(Product product)
     {
         _context.Products.Update(product);
         await _context.SaveChangesAsync();
+        return product;
     }
 
     public async Task<IEnumerable<Product>> GetProductByCategoryAsync(string category)
@@ -52,6 +55,11 @@ public class ProductRepository : Repository<Product>, IProductRepository
     public async Task<Product?> GetProductByIdAsync(int id)
     {
         return await _context.Products.FirstOrDefaultAsync(p => p.Id == id);
+    }
+
+    public override async Task<IEnumerable<Product>> GetAllAsync()
+    {
+        return await _context.Products.ToListAsync();
     }
 
 }

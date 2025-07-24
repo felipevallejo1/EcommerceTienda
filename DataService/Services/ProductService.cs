@@ -22,13 +22,11 @@ namespace DataService.Services;
       public async Task AddProductAsync(Product product)
       {
          await _productRepository.AddAsync(product);
-         await _productRepository.SaveAsync();
       }  
      
       public async Task<Product> UpdateProductAsync(Product product)
       {
          await _productRepository.UpdateAsync(product);
-         await _productRepository.SaveAsync();
          return product;
 
       }
@@ -43,7 +41,6 @@ namespace DataService.Services;
           }
 
           await _productRepository.RemoveAsync(product);
-          await _productRepository.SaveAsync();
           return true;
       }
 

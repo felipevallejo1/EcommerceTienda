@@ -18,34 +18,30 @@ namespace DataService.Repositories
             _dbSet = context.Set<T>();
         }
 
-        public async Task<T> AddAsync(T entity)
+        public virtual async Task<T> AddAsync(T entity)
         {
             throw new NotImplementedException();
         }
 
-        public async Task<T> UpdateAsync(T entity)
+        public virtual async Task<T> UpdateAsync(T entity)
         {
             throw new NotImplementedException(); ;
         }
 
-        public async Task<T> RemoveAsync(T entity)
+        public virtual async Task<T> RemoveAsync(T entity)
         {
             throw new NotImplementedException();
         }
 
-        public async Task<T?> GetByIdAsync(long id)
+        public virtual async Task<T?> GetByIdAsync(long id)
         {
             throw new NotImplementedException();
         }
 
-        public async Task<IEnumerable<T>> GetAllAsync()
+        public virtual async Task<IEnumerable<T>> GetAllAsync()
         {
             throw new NotImplementedException();
         }
 
-        public async Task SaveAsync()
-        {
-            throw new NotImplementedException();
-        }
     }
 }

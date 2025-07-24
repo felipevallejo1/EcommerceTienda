@@ -22,7 +22,6 @@ namespace DataService.Services;
      public async Task AddOrderAsync(CustomerOrder order)
      {
          await _customerOrderRepository.AddAsync(order);
-         await _customerOrderRepository.SaveAsync();
      }
 
      public async Task<bool> DeleteOrderAsync(int id)
@@ -34,7 +33,6 @@ namespace DataService.Services;
         }
 
         await _customerOrderRepository.RemoveAsync(order);
-        await _customerOrderRepository.SaveAsync();
         return true;
      }
 

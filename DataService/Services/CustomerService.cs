@@ -22,12 +22,11 @@ public class CustomerService : ICustomerService
     public async Task AddCustomerAsync(Customer customer)
     {
         await _customerRepository.AddAsync(customer);
-        await _customerRepository.SaveAsync();
     }
 
     public async Task<bool> DeleteCustomerAsync(int id)
     {
-        var customer = await _customerRepository.GetByIdAsync(id);
+        var customer = await _customerRepository.GetCustomerByIdAsync(id);
 
         if (customer == null)
         {
@@ -35,14 +34,12 @@ public class CustomerService : ICustomerService
         }
 
         await _customerRepository.RemoveAsync(customer);
-        await _customerRepository.SaveAsync();
-
         return true;
     }
 
     public async Task<Customer?> UpdateCustomer(Customer customer)
     {
-        var existingCustomer = await _customerRepository.GetByIdAsync(customer.Id);
+        var existingCustomer = await _customerRepository.GetCustomerByIdAsync(customer.Id);
         if (existingCustomer == null)
         {
             return null;

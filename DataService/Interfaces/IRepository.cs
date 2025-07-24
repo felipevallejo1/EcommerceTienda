@@ -10,6 +10,6 @@ namespace DataService.Interfaces
         Task<T> RemoveAsync(T entity);
         Task<T?> GetByIdAsync(long id);
         Task<IEnumerable<T>> GetAllAsync();
-        Task SaveAsync();
+
     }
 }

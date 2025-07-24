@@ -38,23 +38,34 @@ public class CustomerRepository : Repository<Customer>, ICustomerRepository
         return customer;
     }
 
-    public async Task AddAsync(Customer customer)
+    public override async Task<Customer> AddAsync(Customer customer)
     {
         await _context.Customers.AddAsync(customer);
         await _context.SaveChangesAsync();
+        return customer;
     }
 
-    public async Task RemoveAsync(Customer customer)
+    public override async Task<Customer> RemoveAsync(Customer customer)
     {
         _context.Customers.Remove(customer);
         await _context.SaveChangesAsync();
+        return customer;
 
     }
 
-    public async Task UpdateAsync(Customer customer)
+    public override async Task<Customer> UpdateAsync(Customer customer)
     {
-        _context.Customers.Update(customer);
-        await _context.SaveChangesAsync();
-    }
+        var existingCustomer = await _context.Customers.FirstOrDefaultAsync(c => c.Id == customer.Id);
+        if (existingCustomer == null)
+        {
+            return null;
+        }
+        
+        existingCustomer.Name = customer.Name;
+        existingCustomer.Username = customer.Username;
+        existingCustomer.Password = customer.Password;
 
+        await _context.SaveChangesAsync();
+        return existingCustomer;
+    }
 }

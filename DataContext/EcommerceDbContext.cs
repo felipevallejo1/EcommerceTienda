@@ -31,13 +31,6 @@ public partial class EcommerceDbContext : DbContext
         modelBuilder.Entity<Customer>(entity =>
         {
             entity.HasKey(e => e.Id).HasName("PK__Customer__3214EC07CC3DF236");
-
-            entity.Property(e => e.Cuit)
-                .HasMaxLength(20)
-                .HasColumnName("CUIT");
-            entity.Property(e => e.Dni)
-                .HasMaxLength(20)
-                .HasColumnName("DNI");
             entity.Property(e => e.Name).HasMaxLength(100);
         });
 

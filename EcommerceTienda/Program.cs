@@ -1,5 +1,9 @@
 using Microsoft.EntityFrameworkCore;
 using DataContext.Data;
+using DataService.Services;
+using DataService.Services.Interfaces;
+using DataService.Repositories;
+using DataService.Interfaces;
 
 var builder = WebApplication.CreateBuilder(args);
 
